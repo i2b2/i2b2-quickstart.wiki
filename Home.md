@@ -1,6 +1,6 @@
 Welcome to the kmullins/i2b2-quickstart wiki!
 
-#i2b2 Docker Installation for AWS on Centos
+#**i2b2 Docker Installation for AWS on Cento**s
 
 * git clone https://github.com/kmullins/i2b2-quickstart.git
 
