@@ -8,6 +8,6 @@ Welcome to the kmullins/i2b2-quickstart wiki!
 
 * cd i2b2-quickstart/scripts/docker
 
-* sudo ./centos_first_docker.sh
+* sudo sh centos_first_docker.sh
 
 * sudo sh centos_first_docker.sh
