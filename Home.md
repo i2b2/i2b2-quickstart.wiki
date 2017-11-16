@@ -1,4 +1,4 @@
-# **Welcome to the kmullins/i2b2-quickstart wiki!**
+# **Welcome to the kmullins/i2b2-quickstart page!**
 
 ## **i2b2 Docker Installation for AWS on Centos**
 
