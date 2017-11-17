@@ -10,4 +10,4 @@
 
 * sudo sh centos_first_docker.sh
 
-* sudo sh centos_first_docker.sh
+* sudo sh run_docker_network.sh
