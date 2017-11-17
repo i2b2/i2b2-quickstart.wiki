@@ -10,4 +10,5 @@
 
 * sudo sh centos_first_docker.sh
 
-* sudo sh run_docker_network.sh
+* sudo sh run_docker_network.sh 123.456.789.123
+    (the 123.456.789.123 should be your AWS external IP needed or web access)
