@@ -12,4 +12,4 @@
 
 * sudo sh run_docker_network.sh 123.456.789.123  
 
-            (the 123.456.789.123 should be your AWS external IP needed or web access)
+            (the 123.456.789.123 should be your AWS external IP needed for web access)
