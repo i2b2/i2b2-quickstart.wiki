@@ -5,7 +5,8 @@
 1. ssh to the aws instance
     * Example :   ssh -i "zredssmm.pem" centos@ec2-192-54-18-255.compute-1.amazonaws.com
 
-2. sudo yum -y install git wget unzip patch bzip2 screen
+2. Install the initial packages needed to install i2b2-quickstart
+      * sudo yum -y install git wget unzip patch bzip2 screen
 
 3. screen
 
