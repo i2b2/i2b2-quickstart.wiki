@@ -26,4 +26,4 @@
 
 9. To verify installation via the i2b2 webclient
    *  http://[ipaddress]/webclient/
-      *  Remember to use the **public/external IP_ADDRESS** of the instance in the cmd above.
+      *  Remember to use the public/external IP_ADDRESS of the instance in the cmd above.
