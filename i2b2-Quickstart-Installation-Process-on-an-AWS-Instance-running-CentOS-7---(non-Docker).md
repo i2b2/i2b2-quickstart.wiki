@@ -1,6 +1,4 @@
-### # i2b2 Quickstart Installation Process on an AWS Instance running CentOS 7
-
-**Installation Process:**
+## **Installation Process:**
 
 1. ssh into your aws instance using your key and connection info identified in the AWS console
       *  ssh -i "zredssmm.pem" centos@ec2-192-54-18-255.compute-1.amazonaws.com
