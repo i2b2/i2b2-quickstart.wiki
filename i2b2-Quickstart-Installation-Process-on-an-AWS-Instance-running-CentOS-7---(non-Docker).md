@@ -1,4 +1,4 @@
-# i2b2 Quickstart Installation Process on an AWS Instance running CentOS 7
+### # i2b2 Quickstart Installation Process on an AWS Instance running CentOS 7
 
 **Installation Process:**
 
